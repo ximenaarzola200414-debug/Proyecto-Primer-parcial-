@@ -1,0 +1,8 @@
+// Define la estructura de un objeto User.
+class User {
+  final String name;
+  final String lastName;
+  final String password;
+
+  User({required this.name, required this.lastName, required this.password});
+}
